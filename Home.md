@@ -1,5 +1,5 @@
-Welcome to the HESXRD-Analysis-Toolkit wiki!
-Created by Sebastian Pfaff and Gary Harlow 
+# **Welcome to the HESXRD-Analysis-Toolkit wiki!**
+_Created by Sebastian Pfaff and Gary Harlow _
 
 This software allows one to extract meaningful data from stacks of images such as those produced in high-energy-surface x-ray diffraction experiemnts. 
 
