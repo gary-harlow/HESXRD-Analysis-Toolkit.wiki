@@ -1,4 +1,5 @@
 Welcome to the HESXRD-Analysis-Toolkit wiki!
+Created by Sebastian Pfaff and Gary Harlow 
 
 This software allows one to extract meaningful data from stacks of images such as those produced in high-energy-surface x-ray diffraction experiemnts. 
 
@@ -6,9 +7,6 @@ Images can be addressed via image number, or angle if that is available. Stacks 
 (where there is angle information) can also be cut to produce an in-plane map. It is designed to be user-friendly and fairly quick so that it can
 be easily used during an experiment. For there are some limitations in that the in-plane lattice vectors are expected to be 90 degrees.
 
-For more general reciprocal space transformaitons abd binning
-See the ESRF Binoculars software. 
-
-authors Sebastian Pfaff and Gary S. Harlow
+For more general reciprocal space transformaitons abd binning See the ESRF Binoculars software. 
 
 This is currently under early development. 
