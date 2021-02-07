@@ -7,7 +7,7 @@ Images can be addressed via image number, or angle if that is available. Stacks 
 (where there is angle information) can also be cut to produce an in-plane map. It is designed to be user-friendly and fairly quick so that it can
 be easily used during an experiment. For there are some limitations in that the in-plane lattice vectors are expected to be 90 degrees.
 
-For more general reciprocal space transformaitons abd binning See the ESRF Binoculars software. 
+For more general reciprocal space transformaitons and binning See the ESRF Binoculars software. 
 
 This is currently under early development. 
 
