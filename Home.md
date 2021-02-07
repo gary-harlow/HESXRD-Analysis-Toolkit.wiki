@@ -11,4 +11,5 @@ For more general reciprocal space transformaitons abd binning See the ESRF Binoc
 
 This is currently under early development. 
 
+![](https://github.com/gary-harlow/HESXRD-Analysis-Toolkit/blob/main/hat.png?raw=true)
 
